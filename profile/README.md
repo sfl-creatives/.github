@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/bingzhanstudios/effects-dae-atualizacoes?label=vers%C3%A3o&style=flat-square&labelColor=0b0b0c&color=c6ff00"></a>
-  <a href="https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/bingzhanstudios/effects-dae-atualizacoes/total?label=downloads&style=flat-square&labelColor=0b0b0c"></a>
+  <a href="https://github.com/sfl-creatives/effects-dae-atualizacoes/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/sfl-creatives/effects-dae-atualizacoes?label=vers%C3%A3o&style=flat-square&labelColor=0b0b0c&color=c6ff00"></a>
+  <a href="https://github.com/sfl-creatives/effects-dae-atualizacoes/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/sfl-creatives/effects-dae-atualizacoes/total?label=downloads&style=flat-square&labelColor=0b0b0c"></a>
   <a href="https://github.com/sfl-creatives/SFL-Creatives/blob/main/LICENSE"><img alt="Licença GPL-3.0" src="https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-8b5cf6?style=flat-square&labelColor=0b0b0c"></a>
   <a href="https://github.com/sfl-creatives/SFL-Creatives"><img alt="Código aberto" src="https://img.shields.io/badge/c%C3%B3digo-aberto-c6ff00?style=flat-square&labelColor=0b0b0c"></a>
   <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-informational?style=flat-square&labelColor=0b0b0c">
@@ -63,7 +63,7 @@ Nossa atuação se sustenta em três pilares:
 
 ## Baixar
 
-**[⬇ Baixar a Safelayer Creatives© para Windows](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest/download/safelayer-editor-instalador.exe)**
+**[⬇ Baixar a Safelayer Creatives© para Windows](https://github.com/sfl-creatives/effects-dae-atualizacoes/releases/latest/download/safelayer-editor-instalador.exe)**
 
 | Sistema | Como | Se atualiza sozinho |
 | :--- | :--- | :--- |
@@ -71,7 +71,7 @@ Nossa atuação se sustenta em três pilares:
 | Linux | AppImage (qualquer distribuição) ou `.deb` (Ubuntu e Debian) | Sim (o `.deb` só avisa) |
 | macOS | `.zip` de teste | Não, só avisa |
 
-O passo a passo de cada sistema está em **[como instalar](https://github.com/bingzhanstudios/effects-dae-atualizacoes#instalar-e-rodar)**.
+O passo a passo de cada sistema está em **[como instalar](https://github.com/sfl-creatives/effects-dae-atualizacoes#instalar-e-rodar)**.
 
 > [!TIP]
 > O link do instalador acima nunca muda: ele sempre baixa a versão mais nova. Pode mandar para quem ainda não tem o app.
@@ -94,15 +94,15 @@ Quer programar com a gente? Comece pelo [guia de contribuição](https://github.
 | Repositório | O que guarda |
 | :--- | :--- |
 | [SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives) | O código do app, sob a GPL-3.0 |
-| [effects-dae-atualizacoes](https://github.com/bingzhanstudios/effects-dae-atualizacoes) | Os instaladores, as notas de versão e as issues de quem usa o app |
+| [effects-dae-atualizacoes](https://github.com/sfl-creatives/effects-dae-atualizacoes) | Os instaladores, as notas de versão e as issues de quem usa o app |
 | [.github](https://github.com/sfl-creatives/.github) | Esta página, a política de segurança e o código de conduta |
 
 ---
 
 ## Participe
 
-* [Conte um problema ou sugira uma função](https://github.com/bingzhanstudios/effects-dae-atualizacoes/issues/new/choose)
-* [Ajude com as traduções](https://github.com/bingzhanstudios/effects-dae-atualizacoes/issues/new/choose): o app está em português, inglês e espanhol
+* [Conte um problema ou sugira uma função](https://github.com/sfl-creatives/effects-dae-atualizacoes/issues/new/choose)
+* [Ajude com as traduções](https://github.com/sfl-creatives/effects-dae-atualizacoes/issues/new/choose): o app está em português, inglês e espanhol
 * [Conheça a Safelayer](https://www.safelayer.com.br) e [acompanhe a Bingzhan no X](https://x.com/bingzhan_studio)
 
 > [!CAUTION]
