@@ -1,6 +1,6 @@
 # Código de Conduta
 
-Vale para todos os repositórios, issues, discussões e canais da Safelayer Creatives (equipe AUREA Studio, da Bingzhan Studio®).
+Vale para todos os repositórios, issues, discussões e canais da Safelayer Creatives© (equipe AUREA Studio, da Bingzhan Studio®).
 
 ## O que esperamos
 

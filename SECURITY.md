@@ -1,6 +1,6 @@
 # Segurança
 
-Levamos a sério a segurança dos nossos softwares, como a Safelayer Creatives, e de quem os usa.
+Levamos a sério a segurança dos nossos softwares, como a Safelayer Creatives©, e de quem os usa.
 
 ## Como avisar uma falha
 
@@ -13,4 +13,4 @@ Conte o que encontrou, como reproduzir e qual versão estava usando. Respondemos
 
 ## Versões com correção
 
-Corrigimos sempre a versão mais recente. A Safelayer Creatives instalada se atualiza sozinha; no portátil e no `.deb`, baixe a versão nova na [página de releases](https://github.com/myangdae/effects-dae-atualizacoes/releases/latest).
+Corrigimos sempre a versão mais recente. A Safelayer Creatives© instalada se atualiza sozinha; no portátil e no `.deb`, baixe a versão nova na [página de releases](https://github.com/myangdae/effects-dae-atualizacoes/releases/latest).

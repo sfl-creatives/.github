@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sfl-creatives/.github/main/images/capa.webp" alt="Safelayer Creatives: a arte de abertura" width="100%">
+  <img src="https://raw.githubusercontent.com/sfl-creatives/.github/main/images/capa.webp" alt="Safelayer Creatives©: a arte de abertura" width="100%">
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <img alt="Gratuito" src="https://img.shields.io/badge/pre%C3%A7o-gratuito-8b5cf6?style=flat-square&labelColor=0b0b0c">
 </p>
 
-# Safelayer Creatives
+# Safelayer Creatives©
 
 Suíte gratuita e de código aberto para criativos: **Safelayer Cut** (vídeo), **Safelayer Stroke** (imagem), **Safelayer Motion** e **Safelayer Mark** (brand kit). Sem assinatura, mantida por doações.
 
@@ -37,7 +37,7 @@ Suíte gratuita e de código aberto para criativos: **Safelayer Cut** (vídeo), 
 
 Enxergamos o software criativo como infraestrutura pública para a expressão humana, e não como um privilégio corporativo.
 
-A Safelayer Creatives nasce para garantir que a classe criativa — os trabalhadores que sustentam a base da comunicação, da arte e do design — tenha acesso irrestrito e gratuito a ferramentas de nível profissional. Não aceitamos a lógica de assinaturas abusivas, preços injustos e barreiras financeiras que limitam o fazer criativo.
+A Safelayer Creatives© nasce para garantir que a classe criativa — os trabalhadores que sustentam a base da comunicação, da arte e do design — tenha acesso irrestrito e gratuito a ferramentas de nível profissional. Não aceitamos a lógica de assinaturas abusivas, preços injustos e barreiras financeiras que limitam o fazer criativo.
 
 Nossa atuação se sustenta em três pilares:
 
@@ -63,7 +63,7 @@ Nossa atuação se sustenta em três pilares:
 
 ## Baixar
 
-**[⬇ Baixar a Safelayer Creatives para Windows](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest/download/safelayer-editor-instalador.exe)**
+**[⬇ Baixar a Safelayer Creatives© para Windows](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest/download/safelayer-editor-instalador.exe)**
 
 | Sistema | Como | Se atualiza sozinho |
 | :--- | :--- | :--- |
@@ -112,7 +112,7 @@ Quer programar com a gente? Comece pelo [guia de contribuição](https://github.
 
 ## Apoie o projeto
 
-A Safelayer Creatives é gratuita e vai continuar sendo. Não há plano pago, recurso bloqueado nem venda de dados: o desenvolvimento depende só de doações da comunidade.
+A Safelayer Creatives© é gratuita e vai continuar sendo. Não há plano pago, recurso bloqueado nem venda de dados: o desenvolvimento depende só de doações da comunidade.
 
 <!-- LINK DE DOAÇÃO: preencher -->
 
@@ -124,4 +124,4 @@ A Safelayer é a marca própria do projeto. Quem faz é a equipe **AUREA Studio*
 
 - Renato Sousa, dono do produto e design: [@myangdae](https://github.com/myangdae)
 
-<sub>Safelayer Creatives · AUREA Studio · Bingzhan Studio® · os projetos seguem o nosso [Código de Conduta](https://github.com/sfl-creatives/.github/blob/main/CODE_OF_CONDUCT.md).</sub>
+<sub>Safelayer Creatives© · AUREA Studio · Bingzhan Studio® · os projetos seguem o nosso [Código de Conduta](https://github.com/sfl-creatives/.github/blob/main/CODE_OF_CONDUCT.md).</sub>
