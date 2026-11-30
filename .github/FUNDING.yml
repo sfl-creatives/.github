@@ -1,0 +1,8 @@
+# Doações: o botão "Sponsor" que o GitHub mostra nos repositórios públicos da Safelayer Creatives.
+# Por estar no repositório .github da organização sfl-creatives, vale para todos os repositórios públicos dela
+# que não tenham um FUNDING.yml próprio.
+# Para ligar uma plataforma, tire o "#" do começo da linha e preencha com o dado real.
+
+# github: # usuário ou organização no GitHub Sponsors (até 4, entre colchetes: [nome1, nome2])
+# ko_fi: # só o nome de usuário no Ko-fi, sem o endereço
+# custom: # links completos de outras plataformas (até 4, entre colchetes e aspas: ["https://..."])
