@@ -26,9 +26,10 @@ Os quatro vêm num instalador só, para **Windows 10 e 11** e **Linux**. A vers�
 ## Participe
 
 * [Baixe a Safelayer Creatives](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) e veja [como instalar em cada sistema](https://github.com/bingzhanstudios/effects-dae-atualizacoes#instalar-e-rodar)
-* [Leia o código](https://github.com/bingzhanstudios/SFL-Creatives): é aberto, sob a licença GPL-3.0. O nome, os logos e a arte ficam de fora ([MARCAS.md](https://github.com/bingzhanstudios/SFL-Creatives/blob/main/MARCAS.md))
+* [Leia o código](https://github.com/sfl-creatives/SFL-Creatives): é aberto, sob a licença GPL-3.0. O nome, os logos e a arte ficam de fora ([MARCAS.md](https://github.com/sfl-creatives/SFL-Creatives/blob/main/MARCAS.md))
 * [Conte um problema ou sugira uma função](https://github.com/bingzhanstudios/effects-dae-atualizacoes/issues/new/choose)
 * [Conheça a Safelayer](https://www.safelayer.com.br)
+* Encontrou um problema de segurança? Siga a nossa [política de segurança](https://github.com/sfl-creatives/.github/blob/main/SECURITY.md) e não abra uma issue pública
 
 ## Apoie o projeto
 
@@ -38,4 +39,4 @@ A Safelayer Creatives é gratuita e vai continuar sendo. Não há plano pago, re
 
 ----
 
-A Safelayer é a marca própria do projeto, feito pela equipe AUREA Studio da [Bingzhan Studio®](https://github.com/bingzhanstudios).
+A Safelayer é a marca própria do projeto, feito pela equipe AUREA Studio da [Bingzhan Studio®](https://github.com/bingzhanstudios). Os projetos seguem o nosso [Código de Conduta](https://github.com/sfl-creatives/.github/blob/main/CODE_OF_CONDUCT.md).
