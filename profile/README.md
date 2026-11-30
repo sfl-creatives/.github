@@ -57,7 +57,7 @@ Nossa atuação se sustenta em três pilares:
 | **Safelayer Mark** | Brand kit: assets de marca, como o logo em 3D com chanfro, cromo, ouro e brilho, girando em laço; exporta PNG e vídeo |
 
 > [!NOTE]
-> Os quatro vêm num instalador só. O que pesa é o motor do app, que é um só para todos; os softwares que você não abre não gastam memória nem processador.
+> Os quatro vêm num instalador só.
 
 ---
 
@@ -74,7 +74,7 @@ Nossa atuação se sustenta em três pilares:
 O passo a passo de cada sistema está em **[como instalar](https://github.com/sfl-creatives/effects-dae-atualizacoes#instalar-e-rodar)**.
 
 > [!TIP]
-> O link do instalador acima nunca muda: ele sempre baixa a versão mais nova. Pode mandar para quem ainda não tem o app.
+> Esse link sempre baixa a versão mais nova.
 
 ---
 
