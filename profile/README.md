@@ -124,4 +124,4 @@ A Safelayer é a marca própria do projeto. Quem faz é a equipe **AUREA Studio*
 
 - Renato Sousa, dono do produto e design: [@myangdae](https://github.com/myangdae)
 
-<sub>Safelayer Creatives© · AUREA Studio · Bingzhan Studio® · os projetos seguem o nosso [Código de Conduta](https://github.com/sfl-creatives/.github/blob/main/CODE_OF_CONDUCT.md).</sub>
+<sub>Safelayer Creatives©, AUREA Studio, Bingzhan Studio®, os projetos seguem o nosso [Código de Conduta](https://github.com/sfl-creatives/.github/blob/main/CODE_OF_CONDUCT.md).</sub>
