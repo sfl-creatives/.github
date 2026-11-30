@@ -13,4 +13,4 @@ Conte o que encontrou, como reproduzir e qual versão estava usando. Respondemos
 
 ## Versões com correção
 
-Corrigimos sempre a versão mais recente. A Safelayer Creatives© instalada se atualiza sozinha; no portátil e no `.deb`, baixe a versão nova na [página de releases](https://github.com/myangdae/effects-dae-atualizacoes/releases/latest).
+Corrigimos sempre a versão mais recente. A Safelayer Creatives© instalada se atualiza sozinha; no portátil e no `.deb`, baixe a versão nova na [página de releases](https://github.com/sfl-creatives/atualizacoes/releases/latest).
